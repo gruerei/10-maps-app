@@ -5,6 +5,8 @@ It detects your current position via the browser's geolocation (GPS) and lets yo
 When you select a place, the app calculates the route, distance and estimated travel time from your location to that destination.
 You can also click anywhere on the map to use that point as the starting location instead of your current position.
 
+URL: https://map-vue-app.netlify.app/
+
 ## Features
 
 - Automatic user geolocation
